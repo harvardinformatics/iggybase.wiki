@@ -1,5 +1,7 @@
 Welcome to the iggybase wiki!
 
+iggybase is a general database frontend. First, we are rolling it out as Laboratory Information Management System (LIMS). The labs scheduled are a helium and protein ordering labs, a sequencing lab, a proteomics lab, and a small molecule mass spec lab. 
+
 Some Tips:
 
 SQLalchemy - Print Tables In Database (Show Tables)
